@@ -1,0 +1,26 @@
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.19
+
+# Database (SQLite for dev, PostgreSQL for prod)
+sqlalchemy[asyncio]>=2.0.36
+aiosqlite>=0.20.0
+
+# Cache & Queue (optional, for production)
+redis>=5.2.0
+celery[redis]>=5.4.0
+
+# Scraping (optional)
+# playwright>=1.49.0
+# playwright-stealth>=1.0.6
+
+# AI / ML
+anthropic>=0.42.0
+
+# Utilities
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+httpx>=0.28.0
+loguru>=0.7.3
+python-dotenv>=1.0.1

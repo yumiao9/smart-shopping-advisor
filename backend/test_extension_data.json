@@ -1,0 +1,27 @@
+{
+  "product_url": "https://item.taobao.com/item.htm?id=123456",
+  "user_profile": {
+    "gender": "female",
+    "height_cm": 163,
+    "weight_kg": 52,
+    "bust_cm": 86,
+    "waist_cm": 68,
+    "hip_cm": 92
+  },
+  "extracted_data": {
+    "title": "韩版宽松显瘦高腰阔腿裤女春季新款垂感直筒裤",
+    "price": 129.00,
+    "original_price": 259.00,
+    "platform": "taobao",
+    "category": "女装",
+    "main_image_url": "https://picsum.photos/400/400",
+    "reviews": [
+      {"rating": 5, "content": "身高163体重52，买的M码刚好合适。面料很舒服，垂感不错。推荐！"},
+      {"rating": 4, "content": "比想象中厚一点，颜色和图片基本一致。做工可以。建议买大一码。"},
+      {"rating": 5, "content": "款式好看，适合日常通勤。质量对得起这个价格。"},
+      {"rating": 5, "content": "质量很好，物流很快。"},
+      {"rating": 1, "content": "穿了两次袖口就开线了，跟客服沟通态度很差。不值这个价。"},
+      {"rating": 5, "content": "做工精细，没有异味。比实体店便宜一半多。"}
+    ]
+  }
+}
